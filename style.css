@@ -1,0 +1,55 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+body{
+    background-color: aqua;
+    text-align: center;
+    
+
+}
+#container{
+    height:70vh;
+    display: flex;
+    justify-content: center;
+     align-items: center;
+}
+#game{
+   height:60vmin;
+   width:60vmin;
+   background-color: yellow;
+   display:flex;
+   flex-wrap: wrap;
+   
+   align-items: center;
+   justify-content: space-evenly;
+   /* font-size:8vmin ; */
+}
+#msg {
+    font-size: 5rem; /* Make the text big */
+    color: white; /* Bright text color */
+    padding: 20px;
+}
+.box{
+    
+    height:32%;
+    width:32%;
+    border:2px solid black;
+    border-radius: 5%;
+    font-size: 70px;
+    background-color: burlywood;
+    color: rgb(46, 2, 2);
+}
+#reset-btn{
+    height:55px;
+    width: 100px;
+    font-size: large;
+}
+
+/* 
+#msg-container{
+    height: 1420mvin;
+    width: 1130mvin;
+    background-color: rgb(198, 129, 108);
+    
+} */
